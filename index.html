@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#152042">
+  <title>El museo de nosotros</title>
+  <meta name="claude:search" content="Museo navideño de fotos en 3D. Se abren unas puertas verdes en una noche con nieve y se camina por un pasillo rojo con cuadros, luces y dedicatorias hasta un árbol de Navidad con las fotos como esferas y una carta. Galería de recuerdos, regalo de Navidad, recorrido virtual.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path fill='%231e4a35' d='M16 3 27 25H5z'/><path fill='%23c79a4b' d='M13 25h6v5h-6z'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;1,400&family=Forum&display=swap">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main id="escena"><div id="mundo"></div></main>
+
+  <button id="entrar" type="button">Abrir las puertas</button>
+
+  <nav id="recorrido" class="oculto" aria-label="Recorrido del museo">
+    <button id="anterior" type="button">Anterior</button>
+    <div id="plano"></div>
+    <button id="siguiente" type="button">Siguiente</button>
+  </nav>
+  <p id="aviso" aria-live="polite"></p>
+
+  <script src="museo.js"></script>
+  <script src="recorrido.js"></script>
+</body>
+</html>
